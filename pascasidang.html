@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pengumuman Hasil Sidang 5 Desember 2026</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1b1f2a;--mut:#5d6578;--ac:#3b5bdb;--ok:#2b9348;--warn:#e08a00;--bad:#d62839;--bd:#e3e6ef;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12141b;--card:#1c2030;--tx:#eef0f7;--mut:#a0a7bc;--ac:#7c93ff;--ok:#4cc26a;--warn:#f0a833;--bad:#ff6b78;--bd:#2c3248;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12141b;--card:#1c2030;--tx:#eef0f7;--mut:#a0a7bc;--ac:#7c93ff;--ok:#4cc26a;--warn:#f0a833;--bad:#ff6b78;--bd:#2c3248;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+main{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.5rem;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 20px}
+.hero{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:20px;display:flex;gap:18px;align-items:center}
+.clock{width:84px;height:84px;flex:none;border-radius:50%;border:4px solid var(--ac);position:relative;background:var(--bg)}
+.clock i{position:absolute;left:50%;bottom:50%;width:3px;background:var(--tx);border-radius:3px;transform-origin:bottom center}
+.clock .h{height:22px;transform:translateX(-50%) rotate(210deg);animation:hh 6s ease-out forwards}
+.clock .m{height:32px;transform:translateX(-50%) rotate(0);animation:mm 6s ease-out forwards}
+.clock b{position:absolute;inset:50% auto auto 50%;width:8px;height:8px;margin:-4px;border-radius:50%;background:var(--ac)}
+@keyframes hh{from{transform:translateX(-50%) rotate(0)}to{transform:translateX(-50%) rotate(570deg)}}
+@keyframes mm{from{transform:translateX(-50%) rotate(0)}to{transform:translateX(-50%) rotate(2160deg)}}
+.pulse{display:inline-block;background:var(--ac);color:#fff;border-radius:99px;padding:2px 12px;font-weight:700;animation:pl 1.8s infinite}
+@keyframes pl{50%{transform:scale(1.07);box-shadow:0 0 0 8px transparent}0%{box-shadow:0 0 0 0 var(--ac)}}
+.path{margin:14px 0 0;color:var(--mut);font-size:.9rem}
+h2{font-size:1.1rem;margin:28px 0 10px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{flex:1;min-width:120px;border:2px solid var(--bd);background:var(--card);color:var(--tx);padding:10px;border-radius:14px;font:inherit;font-weight:600;cursor:pointer;transition:.2s}
+.tabs button[aria-selected=true]{transform:translateY(-3px)}
+.tabs button[data-k=ok][aria-selected=true]{border-color:var(--ok);color:var(--ok)}
+.tabs button[data-k=w][aria-selected=true]{border-color:var(--warn);color:var(--warn)}
+.tabs button[data-k=bad][aria-selected=true]{border-color:var(--bad);color:var(--bad)}
+.panel{display:none;margin-top:14px}.panel.on{display:block}
+.steps{position:relative;padding-left:34px}
+.steps:before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:3px;background:var(--bd);border-radius:3px}
+.step{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;margin-bottom:10px;opacity:0;transform:translateX(-24px)}
+.panel.on .step{animation:in .5s forwards;animation-delay:calc(var(--i)*.15s)}
+@keyframes in{to{opacity:1;transform:none}}
+.step:before{content:attr(data-n);position:absolute;left:-34px;top:10px;width:28px;height:28px;border-radius:50%;background:var(--ok);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.85rem}
+.step small{display:block;color:var(--mut);word-break:break-word}
+.note{background:var(--card);border:1px solid var(--bd);border-left:6px solid var(--warn);border-radius:14px;padding:14px 16px;opacity:0;animation:in .5s .1s forwards}
+.note.bad{border-left-color:var(--bad)}
+.chat{display:inline-block;margin-top:8px;background:var(--ok);color:#fff;border-radius:14px 14px 14px 2px;padding:6px 12px;font-size:.9rem;animation:pop 2s infinite}
+@keyframes pop{50%{transform:translateY(-4px)}}
+.files{display:grid;gap:10px}
+.file{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;opacity:0;transform:translateY(16px)}
+.rev .file{animation:in .5s forwards;animation-delay:calc(var(--i)*.2s)}
+.ico{width:34px;height:44px;border-radius:5px;background:var(--ac);flex:none;position:relative}
+.ico:after{content:"";position:absolute;right:0;top:0;border:8px solid transparent;border-top-color:var(--card);border-right-color:var(--card)}
+.map{display:flex;align-items:center;gap:10px;margin-top:12px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;opacity:0}
+.rev .map{animation:in .5s 1s forwards}
+.folder{width:46px;height:34px;border:2px solid var(--mut);border-top:3px solid var(--bad);border-radius:6px;background:transparent;flex:none}
+.hint{color:var(--mut);font-size:.85rem;margin-top:10px}
+.fade{opacity:0;transform:translateY(18px);transition:.6s}
+.fade.v{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Pengumuman Hasil Sidang</h1>
+<p class="sub">Sidang Sarjana dan Diploma Tiga · 5 Desember 2026</p>
+
+<section class="hero">
+<div class="clock" aria-hidden="true"><i class="h"></i><i class="m"></i><b></b></div>
+<div>
+<div>Hasil sidang dapat dilihat pukul</div>
+<div><span class="pulse">19.00 WIB</span></div>
+<div class="path">Studentsite → Akademik → Sidang → Hasil</div>
+</div>
+</section>
+
+<h2>Bagaimana hasilmu?</h2>
+<div class="tabs" role="tablist">
+<button role="tab" data-k="ok" data-p="p1" aria-selected="true">A. Lulus</button>
+<button role="tab" data-k="w" data-p="p2" aria-selected="false">B. Tidak lulus 1 MK</button>
+<button role="tab" data-k="bad" data-p="p3" aria-selected="false">C. Tidak lulus 3 MK</button>
+</div>
+
+<div id="p1" class="panel on">
+<div class="steps">
+<div class="step" style="--i:0" data-n="1"><b>Segera revisi skripsi</b><small>Khusus jalur skripsi</small></div>
+<div class="step" style="--i:1" data-n="2"><b>Cek keuangan</b><small>keuangan@gunadarma.ac.id</small></div>
+<div class="step" style="--i:2" data-n="3"><b>Sumbangan buku perpustakaan</b><small>0817-6690-878 atau LC di library.gunadarma.ac.id · Senin–Jumat 08.30–16.00 WIB</small></div>
+<div class="step" style="--i:3" data-n="4"><b>Registrasi career</b><small>tracer.gunadarma.ac.id · career@gunadarma.ac.id</small></div>
+<div class="step" style="--i:4" data-n="5"><b>Pengurusan wisuda</b><small>wisuda@gunadarma.ac.id</small></div>
+</div>
+<div class="note" style="margin-top:6px;border-left-color:var(--ok)">Kelima langkah ini adalah syarat pengambilan SKL atau ijazah dan transkrip (transkrip@gunadarma.ac.id), dan boleh dikerjakan secara acak.</div>
+</div>
+
+<div id="p2" class="panel">
+<div class="note"><b>Tunggu chat WhatsApp</b> dari bagian sidang untuk prosedur selanjutnya.<br><span class="chat">💬 Pesan dari Bagian Sidang…</span></div>
+</div>
+
+<div id="p3" class="panel">
+<div class="note bad"><b>Hubungi admin via WhatsApp</b> untuk langkah berikutnya.<br><span class="chat" style="background:var(--bad)">📞 08986763060</span></div>
+</div>
+
+<h2 class="fade">Informasi tambahan: tanda tangan lembar pengesahan</h2>
+<p class="fade sub" style="margin-top:-4px">Tidak perlu lagi membawa hardcover skripsi. Bawa berkas ini ke Loket Administrasi Kampus D:</p>
+<div class="files rev fade" id="rev">
+<div class="file" style="--i:0"><span class="ico"></span><div><b>Lembar cover</b><br><small>1 lembar</small></div></div>
+<div class="file" style="--i:1"><span class="ico"></span><div><b>Lembar pengesahan</b><br><small>Sudah ditandatangani basah oleh dosen pembimbing (boleh lebih dari 1 lembar)</small></div></div>
+<div class="file" style="--i:2"><span class="ico"></span><div><b>Lembar kata pengantar</b><br><small>1 lembar</small></div></div>
+<div class="map" style="margin-top:0"><span class="folder"></span><div>Klip semua berkas, masukkan ke map putih transparan, beri label warna merah di luar map.</div></div>
+<div class="hint">Lembar pengesahan diunduh di menu Hasil Sidang setelah revisi di-ACC dosen penguji. Wajib tunjukkan validasi revisi dari pembimbing atau penguji, berupa lembar validasi cetak atau tampilan studentsite.</div>
+</div>
+
+<p class="sub fade" style="margin-top:28px">Bagian Sidang Sarjana dan Diploma</p>
+</main>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+b.addEventListener('click',function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b)});
+document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+void document.body.offsetWidth;
+document.getElementById(b.dataset.p).classList.add('on');
+});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
